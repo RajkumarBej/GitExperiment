@@ -3,6 +3,7 @@ public class Student{
     String name="surya";
     public static void main(String[] args) {
         Student std=new Student();
+        std.message();
     }
 
     public void message(){
